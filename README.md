@@ -3,9 +3,10 @@
 # Merhaba, ben Yusuf Kaan 👋
 ### Yazılım Mühendisliği Öğrencisi • Cybersecurity, AI & Backend Developer
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Yusuf%20Kaan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yusuf-kaan-641b5324b/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40yusfkaan0-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yusfkaan0/)
 [![Email](https://img.shields.io/badge/Email-yo589244%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yo589244@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-ykaan0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ykaan0)
-[![Focus](https://img.shields.io/badge/Focus-Cybersecurity%20%E2%80%A2%20AI%20%E2%80%A2%20Backend-0A66C2?style=for-the-badge)](#)
 
 </div>
 
@@ -67,4 +68,6 @@ class YusufKaan:
 ### 📫 İletişim / Contact
 
 Projeler, açık kaynak iş birlikleri veya sorularınız için bana her zaman ulaşabilirsiniz:
+- 💼 **LinkedIn:** [linkedin.com/in/yusuf-kaan-641b5324b](https://www.linkedin.com/in/yusuf-kaan-641b5324b/)
+- 📸 **Instagram:** [@yusfkaan0](https://www.instagram.com/yusfkaan0/)
 - 📧 **E-posta:** [yo589244@gmail.com](mailto:yo589244@gmail.com)
